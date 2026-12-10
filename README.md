@@ -59,11 +59,11 @@ Data Visualization – line chart, bar charts, horizontal bar charts and donut c
 
 ## 📊 Key Performance Indicators
 KPI	Value
-# 💰 Total Revenue	₹5.30 Crore (₹53,012,506)
-# 🛒 Total Orders	1,97,430
-# 🧾 Average Order Value	₹268.51
-# ⭐ Average Rating	4.34 / 5
-# 🗳️ Total Rating Count	55,91,574
+💰 Total Revenue	₹5.30 Crore (₹53,012,506)
+🛒 Total Orders	1,97,430
+🧾 Average Order Value	₹268.51
+⭐ Average Rating	4.34 / 5
+🗳️ Total Rating Count	55,91,574
 
 ## 💡 Business Insights
 1. Monthly Revenue Trend
