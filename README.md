@@ -1,7 +1,7 @@
-🍽️ Swiggy Sales & Order Analysis
+## 🍽️ Swiggy Sales & Order Analysis
 An end-to-end exploratory data analysis of 197,430 Swiggy food orders across 28 Indian states (January – August 2025). The project measures sales performance, identifies revenue drivers by geography, time and food type, and turns the findings into business recommendations.
 
-📑 Table of Contents
+## 📑 Table of Contents
 Business Objectives
 Dataset Overview
 Tools & Techniques
@@ -11,15 +11,15 @@ Business Insights
 Business Recommendations
 Conclusion
 Project Structure
-How to Run
-Author
-🎯 Business Objectives
+
+## 🎯 Business Objectives
 Measure overall performance – total revenue, total orders, average order value and customer ratings.
 Track sales over time – identify monthly, quarterly and day-of-week revenue patterns.
 Find top-performing markets – rank states and cities by revenue contribution.
 Understand customer food preferences – compare Veg vs Non-Veg revenue share.
 Support decisions – convert analysis into actionable recommendations for marketing, operations and expansion.
-📂 Dataset Overview
+
+## 📂 Dataset Overview
 Attribute	Details
 Records	197,430 rows × 10 columns
 Period	01 Jan 2025 – 31 Aug 2025
@@ -36,7 +36,8 @@ Dish Name	object	Item ordered
 Price (INR)	float	Price of the dish
 Rating	float	Dish/restaurant rating (1.5 – 5.0)
 Rating Count	int	Number of ratings received
-🛠️ Tools & Techniques
+
+## 🛠️ Tools & Techniques
 Tool / Library	Purpose
 Python	Core programming language
 Pandas	Data loading, cleaning, transformation and aggregation
@@ -46,7 +47,8 @@ Seaborn	Statistical visualization support
 Plotly Express	Interactive charts – donut chart, state and city bar charts
 Jupyter Notebook	Interactive analysis and documentation
 Excel	Raw data source
-🔍 Data Analysis Techniques
+
+## 🔍 Data Analysis Techniques
 Data Understanding – inspected structure with head(), tail(), shape, info() and dtypes.
 Descriptive Statistics – used describe() to review price, rating and rating-count distributions and spot outliers (prices from ₹0.95 to ₹8,000).
 Date Feature Engineering – derived YearMonth, DayName and Quarter from Order Date using dt.to_period() and dt.day_name().
@@ -54,14 +56,16 @@ Text-Based Classification – created a Food Category column (Veg / Non-Veg) by 
 Aggregation & Grouping – groupby() with sum(), mean(), count() and named aggregations (agg()) to build monthly, daily, quarterly, state and city summaries.
 Ranking – nlargest() and sort_values() to identify top states and cities.
 Data Visualization – line chart, bar charts, horizontal bar charts and donut chart for clear storytelling.
-📊 Key Performance Indicators
+
+## 📊 Key Performance Indicators
 KPI	Value
-💰 Total Revenue	₹5.30 Crore (₹53,012,506)
-🛒 Total Orders	1,97,430
-🧾 Average Order Value	₹268.51
-⭐ Average Rating	4.34 / 5
-🗳️ Total Rating Count	55,91,574
-💡 Business Insights
+# 💰 Total Revenue	₹5.30 Crore (₹53,012,506)
+# 🛒 Total Orders	1,97,430
+# 🧾 Average Order Value	₹268.51
+# ⭐ Average Rating	4.34 / 5
+# 🗳️ Total Rating Count	55,91,574
+
+## 💡 Business Insights
 1. Monthly Revenue Trend
 Revenue stayed stable between ₹6.3M and ₹6.8M per month.
 January (~₹6.83M) was the highest month; February (~₹6.27M) was the lowest, partly because it has fewer days.
@@ -96,7 +100,7 @@ Rank	City	Approx. Revenue
 Bengaluru alone contributes about 10% of total revenue.
 7. Ratings Engagement
 Average rating is high (4.34), but the median rating count is only 2 and at least 25% of items have zero ratings – customer feedback is limited for many dishes.
-✅ Business Recommendations
+## ✅ Business Recommendations
 Strengthen leading markets – protect Bengaluru and Karnataka with loyalty programs, faster delivery and premium restaurant partnerships.
 Grow second-tier cities – Lucknow, Hyderabad, Mumbai and New Delhi are close in revenue; targeted campaigns can push them toward Bengaluru's level.
 Expand in low-revenue states – onboard more restaurants and run introductory offers in North-Eastern states and other under-performing regions.
@@ -105,11 +109,11 @@ Plan for weekend peaks – increase delivery partner availability on Fridays, Sa
 Prioritize vegetarian offerings – feature top veg dishes in recommendations, while promoting non-veg combos to grow its 37% share.
 Prepare for seasonal dips – use promotions in February and June, the weaker months.
 Increase customer feedback – encourage ratings through post-order prompts and small rewards, since many dishes have few or no ratings.
-🏁 Conclusion
+## 🏁 Conclusion
 
 Swiggy generated ₹5.30 Crore from 1.97 lakh orders between January and August 2025, with a healthy average order value of ₹268.51 and a consistent 4.34 rating. Revenue is stable month-to-month and slightly stronger toward the weekend. Growth is concentrated in Karnataka (Bengaluru), and vegetarian food drives nearly two-thirds of revenue. Focusing on second-tier cities, under-served states, weekday promotions and stronger customer engagement offers the clearest path to further growth.
 
-📁 Project Structure
+## 📁 Project Structure
 Swiggy-Sales-Analysis/
 │
 ├── data/
