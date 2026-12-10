@@ -1,4 +1,4 @@
-## 🍽️ Swiggy Sales & Order Analysis
+# 🍽️ Swiggy Sales & Order Analysis
 An end-to-end exploratory data analysis of 197,430 Swiggy food orders across 28 Indian states (January – August 2025). The project measures sales performance, identifies revenue drivers by geography, time and food type, and turns the findings into business recommendations.
 
 ## 📑 Table of Contents
